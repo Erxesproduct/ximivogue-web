@@ -14,7 +14,7 @@ export const STORE_CONFIG = {
   phone: "88431887",
   email: "bumbugurmarketing@gmail.com",
   social: {
-    facebook: "https://www.facebook.com/XimivogueMongoliaOfficial/",
+    facebook: "https://www.facebook.com/Fashionbox.bumbugur",
     instagram: "https://www.instagram.com/ximivogue.mongolia/",
     youtube: "https://www.youtube.com/c/XIMIVOGUE/",
   },
